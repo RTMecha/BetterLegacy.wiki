@@ -14,5 +14,6 @@
 
 ### Fixes
 - Selection bug is no more. This was caused by the selection system being handled by a list that is added to rather than a toggle (boolean) value, and it was also caused by applying prefabs not removing the timeline object from the timeline list.
+- Fixed the naming of themes and prefabs being forced to type in a specific way. Prefab names couldn't have spaces but could have numbers and theme names could have spaces but no symbols
 
 ### Misc
