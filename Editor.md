@@ -24,3 +24,5 @@
 
 ### Misc
 - Undo / Redo now applies to object deleting.
+- Clicking the mouse scrollwheel on an input field will usually flip the value to either positive or negative. (however doing this on the Editor Layer input field will only show a notification detailing a list of layers that have objects)
+- Scrolling on an input field will increase / decrease the value by a specific amount. This was added to all event keyframe editors since they didn't have it for some reason.
