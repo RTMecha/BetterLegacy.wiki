@@ -7,6 +7,10 @@
    - Right click a level in the editor level list to show the autosaves popup.
 - VG to LS and LS to VG converting.
    - You'll find ways to convert the JSON formats in different places.
+- Editor settings
+   - Editor info
+   - Layer colors editor
+   - Marker colors editor
 
 ### Optimizations
 - Lessened the amount of repeating get UI code.
