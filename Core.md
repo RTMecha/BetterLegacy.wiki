@@ -15,6 +15,14 @@
    - Repeating
    - Speed (WIP)
    - Parenting
+- Background Objects are a lot more advanced now, with the following features:
+   - Z Position
+   - Z Scale
+   - Iterations
+   - Fade Color
+   - Hue, Saturation & Value for Fade Color and Normal Color
+   - 3D Rotation (X / Y)
+   - Custom reactive settings for postion, scale, rotation and color
 
 ### Optimizations
 - Implements [Catalyst](https://github.com/Reimnop/Catalyst) object optimization.
