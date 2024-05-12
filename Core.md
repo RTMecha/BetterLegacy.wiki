@@ -23,11 +23,21 @@
    - Hue, Saturation & Value for Fade Color and Normal Color
    - 3D Rotation (X / Y)
    - Custom reactive settings for postion, scale, rotation and color
+- Metadata stores more data such as:
+   - Arcade / server ID
+      - This is used for referencing the level outside of the workshop, such as for modifiers.
+   - Creator Links
+   - Song Links
+   - Tags
+   - New difficulties: Animation and Master
+   - Level Name
+- A ton of new text object things. More detail is in the editor's documentation feature.
 
 ### Optimizations
 - Implements [Catalyst](https://github.com/Reimnop/Catalyst) object optimization.
 
 ### Fixes
+- Due to the Catalyst animation system, instant keyframes are now properly instant.
 
 ### Misc
 - Prefab Object offsets fully implemented. They exist in unmodded, but aren't useable in editor and usually had some issues.
