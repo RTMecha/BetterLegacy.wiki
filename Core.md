@@ -2,6 +2,19 @@
 - A whole array of new shapes to use, such as diamond, chevron arrow, image shape, pentagon and more.
 - Brings back the old video background feature. This can be used by placing a video called "bg.mp4" or "bg.mov" in the level folder containing level.lsb and it will add the video to the background.
 - Themes now have 18 object color slots and 18 effect color slots.
+- Homing keyframes
+   - Homing keyframes are a type of random a keyframe can use. They consist of two types:
+      - Static homing tracks the player only when the keyframe begins animating.
+      - Dynamic homing always tracks the players' position, but at a delay.
+   - Does not work well if the object is parented to something.
+   - Position follows the player, rotation looks at the player and color changes to another color as the player gets closer.
+- Relative keyframes
+- Opacity, hue, saturation and value (brightness) values for color keyframes.
+- Z axis value for position keyframes.
+- Prefab Objects now have new values:
+   - Repeating
+   - Speed (WIP)
+   - Parenting
 
 ### Optimizations
 - Implements [Catalyst](https://github.com/Reimnop/Catalyst) object optimization.
@@ -9,3 +22,4 @@
 ### Fixes
 
 ### Misc
+- Prefab Object offsets fully implemented. They exist in unmodded, but aren't useable in editor and usually had some issues.
