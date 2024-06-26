@@ -1,4 +1,6 @@
 ### Features
+- Fully customizable player models.
+- A new game mode: Platformer!
 
 ### Optimizations
 
