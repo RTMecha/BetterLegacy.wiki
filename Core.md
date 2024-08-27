@@ -1,6 +1,7 @@
 ### Features
 - A whole array of new shapes to use, such as diamond, chevron arrow, image shape, pentagon and more.
 - Brings back the old video background feature. This can be used by placing a video called "bg.mp4" or "bg.mov" in the level folder containing level.lsb and it will add the video to the background.
+   - The video background can be animated via the Video BG event keyframes.
 - Themes now have 18 object color slots and 18 effect color slots.
 - Homing keyframes
    - Homing keyframes are a type of random a keyframe can use. They consist of two types:
