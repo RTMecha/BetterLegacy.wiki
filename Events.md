@@ -1,7 +1,7 @@
 ### Features
 - Includes 40 event keyframes as listed below.
 - Shake X / Y
-- Shake Interpolation / Speed (WIP)
+- Shake Smoothness / Speed
 - Bloom Diffusion, Threshold, Anamorphic Ratio, Color, Hue, Saturation and Value
 - Vignette Color, Hue, Saturation and Value
 - Lens Center X / Y, Intensity X / Y and Scale.

@@ -7,6 +7,7 @@
    - Right click a level in the editor level list to show the autosaves popup.
 - VG to LS and LS to VG converting.
    - You'll find ways to convert the JSON formats in different places.
+   - If you want to convert from VG to LS, you'll find a button for that under the File dropdown.
 - Editor settings
    - Editor info
    - Layer colors editor
