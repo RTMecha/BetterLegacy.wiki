@@ -2,7 +2,7 @@ The editor is one of the primary focuses of BetterLegacy, with a ton of new feat
 
 ## Features
 ### Level Combiner
-Allows the combining of two or more levels.
+Allows the combining of two or more levels.   
 ![editor_level_combiner](https://github.com/user-attachments/assets/fab6ba03-6cd2-4154-9922-596cd9ecfa4e)
 
 ### Debugger
