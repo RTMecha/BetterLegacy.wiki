@@ -1,9 +1,9 @@
-# Editor
 The editor is one of the primary focuses of BetterLegacy, with a ton of new features, fixes and general QOL improvements.
 
 ## Features
 ### Level Combiner
 Allows the combining of two or more levels.
+![editor_level_combiner](https://github.com/user-attachments/assets/fab6ba03-6cd2-4154-9922-596cd9ecfa4e)
 
 ### Debugger
 Only shows if [UnityExplorer](https://github.com/sinai-dev/UnityExplorer) is installed.
