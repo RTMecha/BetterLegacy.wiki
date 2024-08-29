@@ -8,3 +8,6 @@ BetterLegacy acts as an all encompassing mod for the **Legacy branch** of Projec
 
 ### Will BetterLegacy be ported to alpha?
 No, the mod depends on a lot of Legacy scene / code that it'd be unviable to port. Even if that weren't an issue, BetterLegacy is considered a separate fork of Project Arrhythmia at this point.
+
+### Why does it say version 4.1.16 instead of 20.4.4?
+It's to keep consistent with versions before the year.month.patch format, and I figured that Legacy branch would have been version 4.1.16 if it had kept going with major.minor.patch.
