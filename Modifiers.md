@@ -3,8 +3,8 @@ Modifiers have two types:
 - Actions (Does whatever the name of the modifier suggests)
 - Triggers (Checks if the name of the modifier is happening and if it is, allow other modifiers to activate)   
 
+Modifiers exist in Beatmap Objects, Background Objects, Players and Levels (level modifiers based on modern triggers).  
 Only a few modifiers will be documented here, the rest can be discovered in the editor.
-Modifiers exist in Beatmap Objects, Background Objects, Players and Levels (level modifiers based on modern triggers).
 ## Beatmap Object Modifiers
 ### Beatmap Object Modifers Actions
 - **setPitch**   
