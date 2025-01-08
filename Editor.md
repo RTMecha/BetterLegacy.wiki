@@ -8,12 +8,13 @@ Allows the combining of two or more levels.
 ### Debugger
 Only shows if [UnityExplorer](https://github.com/sinai-dev/UnityExplorer) is installed.
 
-### Better Autosaves
-Right click a level in the editor level list to show the autosaves popup.
+### Context Menu
+Right click things in the editor UI to show a context menu. This adds a ton of functions for you to use when using the editor.
 
 ### VG to LS and LS to VG converting.
 You'll find ways to convert the JSON formats in different places.   
 If you want to convert from VG to LS, you'll find a button for that under the File dropdown.
+[1.7.0+] You can also load a level made in the VG format in the editor, but themes will not load.
 
 ### Editor settings
 Editor info   
