@@ -1,7 +1,8 @@
 #### Contents
 
 1. **[[Home | Home]]**
-2. **Game**  
+2. **[[Dictionary | Dictionary]]**
+3. **Game**  
     2.1. [[ Configs | Configs ]]  
     2.2. [[ Core | Core ]]  
     2.3. [[ Editor | Editor ]]  
@@ -11,7 +12,7 @@
     2.7. [[ Arcade | Arcade ]]  
     2.8. [[ Menus | Menus ]]  
     2.9. [[ Companion | Companion ]]  
-3. **Code**  
+4. **Code**  
     3.1. [[ Essentials | CodeEssentials ]]  
     3.2. [[ Guidelines | CodeGuidelines ]]  
     3.3. [[ Data | CodeData ]]  
