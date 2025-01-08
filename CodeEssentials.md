@@ -3,7 +3,7 @@
 BetterLegacy has a ton of helper methods and classes you can use while contributing, the classes listed below are the ones most useful.
 - [CoreHelper](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Helpers/CoreHelper.cs)
 	- Used for general purposes.
-- [AlepthNetworkManager](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Managers/Networking/AlephNetworkManager.cs)
+- [AlepthNetworkManager](https://github.com/RTMecha/BetterLegacy/blob/master/Core/AlephNetwork.cs)
 	- Manages all things related to networking. Don't mind the name, that's just lore.
 - [LevelManager](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Managers/LevelManager.cs)
 	- Manages level loading and player save data.

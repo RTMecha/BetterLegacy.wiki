@@ -35,15 +35,15 @@
 	- Usage: Stores default global values related to the Project Arrhythmia application.
 
 ### Arcade
-- [Level](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Level.cs)
+- [Level](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Level/Level.cs)
 	- Usage: Stores metadata, icon and song and can be used to play a level in-game via [LevelManager](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Managers/LevelManager.cs).
-- [LevelCollection](https://github.com/RTMecha/BetterLegacy/blob/master/Core/LevelCollection.cs)
+- [LevelCollection](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Level/LevelCollection.cs)
 	- Usage: Stores multiple levels, a collection icon and banner.
 
 ### Editor
-- [TimelineObject](https://github.com/RTMecha/BetterLegacy/blob/master/Editor/TimelineObject.cs)
+- [TimelineObject](https://github.com/RTMecha/BetterLegacy/blob/master/Editor/Data/TimelineObject.cs)
 	- Usage: Stores data for BeatmapObjects, PrefabObjects and EventKeyframes.
-- [TimelineMarker](https://github.com/RTMecha/BetterLegacy/blob/master/Editor/TimelineMarker.cs)
+- [TimelineMarker](https://github.com/RTMecha/BetterLegacy/blob/master/Editor/Data/TimelineMarker.cs)
 	- Usage: Stores data for Markers.
 - [PrefabType](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/PrefabType.cs)
 	- Based on: DataManager.PrefabType
@@ -54,24 +54,23 @@
 - [Marker](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Marker.cs)
 	- Based on: DataManager.GameData.BeatmapData.Marker
 	- Usage: Organizing sections of a level in the editor.
-- [Document](https://github.com/RTMecha/BetterLegacy/blob/master/Editor/Document.cs)
+- [Document](https://github.com/RTMecha/BetterLegacy/blob/master/Editor/Data/Document.cs)
 	- Usage: Documentation.
-- [EditorWrapper](https://github.com/RTMecha/BetterLegacy/blob/master/Editor/EditorWrapper.cs)
-	- Based on: EditorManager.MetadataWrapper
+- [EditorWrapper](https://github.com/RTMecha/BetterLegacy/blob/master/Editor/Data/LevelPanel.cs)
 	- Usage: Storing editor levels.
-- [PrefabPanel](https://github.com/RTMecha/BetterLegacy/blob/master/Editor/PrefabPanel.cs)
+- [PrefabPanel](https://github.com/RTMecha/BetterLegacy/blob/master/Editor/Data/PrefabPanel.cs)
 	- Usage: Storing Prefab panel data.
-- [ThemePanel](https://github.com/RTMecha/BetterLegacy/blob/master/Editor/ThemePanel.cs)
+- [ThemePanel](https://github.com/RTMecha/BetterLegacy/blob/master/Editor/Data/ThemePanel.cs)
 	- Usage: Storing Theme panel data.
 
 ### Misc
-- [Exists](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Exists.cs)
+- [Exists](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Exists.cs)
 	- Usage: If the object exists.
 - [Achievement](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Achievement.cs)
 	- Usage: Yet to be implemented custom achievement.
 - [LegacyTracker](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/LegacyTracker.cs)
 	- Usage: Used for the legacyTail modifier to make objects act like the tail of the Legacy player.
-- [Shape](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Shape.cs)
+- [Shape](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Shape.cs)
 	- Usage: Storing icon, name, type / index and mesh data for PA shapes.
-- [Version](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Version.cs)
+- [Version](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Version.cs)
 	- Usage: Struct used for a major.minor.patch (iteration) version.

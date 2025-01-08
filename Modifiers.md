@@ -5,6 +5,8 @@ Modifiers have two types:
 
 Modifiers exist in Beatmap Objects, Background Objects, Players and Levels (level modifiers based on modern triggers).  
 Only a few modifiers will be documented here, the rest can be discovered in the editor.
+
+
 ## Beatmap Object Modifiers
 ### Beatmap Object Modifers Actions
 - **setPitch**   
@@ -146,6 +148,7 @@ Only a few modifiers will be documented here, the rest can be discovered in the 
    Copies the axis (E.G. position X, scale Y, etc) of another object and applies it to an axis of the current object with set limits and offsets. Basically, works like secondary parenting.
 - **loadInterface**   
    Loads a custom interface from the level folder.
+
 ### Beatmap Object Modifers Triggers
 - **disableModifier**   
    Prevents all modifiers from running. Useful for debugging.
@@ -154,17 +157,20 @@ Only a few modifiers will be documented here, the rest can be discovered in the 
 - **playerHealthEquals**   
    Trigger is active if the player's health is equal to the modifier value.
 
+
 ## Background Object Modifiers
 ### Background Object Modifers Actions
 - **setActive**   
    Sets the background active / inactive. If it is inactive, rendering is disabled therefore optimizing a level.
 - **animateObject**   
 - **copyAxis**   
+
 ### Background Object Modifers Triggers
 - **timeLesserEquals**   
 - **timeGreaterEquals**   
 - **timeLesser**   
 - **timeGreater**   
+
 
 ## Player Modifiers (yet to be fully implemented)
 ### Player Modifiers Actions
@@ -176,6 +182,7 @@ Only a few modifiers will be documented here, the rest can be discovered in the 
    Hits the player. Not sure why you would want this but sure, why not.
 - **signalModifier**   
    Based on the Beatmap Object Modifier signalModifier. Only used for cases where a player model is specifically made for a specific level.
+
 ### Player Modifiers Triggers
 - **actionPress**   
    Checks what button / key of the player is being pressed. (Not implemented, currently only checks for boost buttons)
@@ -194,11 +201,13 @@ Only a few modifiers will be documented here, the rest can be discovered in the 
 - **isDead**   
 - **isBoosting**   
 
-Level modifiers require an action and a trigger to be a part of it. (Some triggers will not be ported from alpha, such as the visual novel events or the player bubble.)
+
 ## Level Modifiers
+Level modifiers require an action and a trigger to be a part of it. (Some triggers will not be ported from alpha, such as the visual novel events or the player bubble.)
 ### Level Modifers Actions
 - **playerlocation**
 - **playerboostlock**
+
 ### Level Modifiers Triggers
 - **none**
 - **time**
