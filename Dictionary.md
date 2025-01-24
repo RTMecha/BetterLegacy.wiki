@@ -50,6 +50,18 @@ The behavior player controls have. Regular for the normal PA movement, Platforme
 ### Easing / Curve Type
 The way an animation interpolates from one keyframe to the next.
 
+### Shape Type or Shape Group
+The group of shapes that contains individual shapes.
+
+### Shape Option or Shape Setting
+An individual shape in a *shape group*.
+
+### Text Shape or Text Object
+An object that has its shape type set to *Text*.
+
+### Image Shape or Image Object
+An object that has its shape type set to *Image*. Can also refer to an image made through a *Text Object*.
+
 
 # Editor
 ### Editor
