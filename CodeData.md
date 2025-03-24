@@ -1,31 +1,31 @@
 # Data
 
 ### Game
-- [GameData](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/GameData.cs)
+- [GameData](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Beatmap/GameData.cs)
 	- Based on: DataManager.GameData
-- [BeatmapObject](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/BeatmapObject.cs)
+- [BeatmapObject](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Beatmap/BeatmapObject.cs)
 	- Based on: DataManager.GameData.BeatmapObject
-- [EventKeyframe](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/EventKeyframe.cs)
+- [EventKeyframe](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Beatmap/EventKeyframe.cs)
 	- Based on: DataManager.GameData.EventKeyframe
-- [Prefab](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Prefab.cs)
+- [Prefab](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Beatmap/Prefab.cs)
 	- Based on: DataManager.GameData.Prefab
-- [PrefabObject](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/PrefabObject.cs)
+- [PrefabObject](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Beatmap/PrefabObject.cs)
 	- Based on: DataManager.GameData.PrefabObject
-- [BackgroundObject](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/BackgroundObject.cs)
+- [BackgroundObject](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Beatmap/BackgroundObject.cs)
 	- Based on: DataManager.GameData.BackgroundObject
-- [LevelBeatmapData](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/LevelBeatmapData.cs)
+- [LevelBeatmapData](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Beatmap/LevelBeatmapData.cs)
 	- Based on: DataManager.GameData.BeatmapData
-- [LevelData](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/LevelData.cs)
+- [LevelData](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Beatmap/LevelData.cs)
 	- Based on: DataManager.GameData.BeatmapData.LevelData
 	- Usage: Stores information to be used for a level, such as default gamemode.
-- [BeatmapTheme](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/BeatmapTheme.cs)
+- [BeatmapTheme](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Beatmap/BeatmapTheme.cs)
 	- Based on: DataManager.BeatmapTheme
 - [PAAnimation](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/PAAnimation.cs)
 	- Usage: custom animation data used for player animations.
-- [Modifier](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Modifier.cs)
+- [Modifier](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Beatmap/Modifier.cs)
 	- Based on: ModifierBase
 	- Usage: For triggering specific events in a level.
-- [ModifierBase](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/ModifierBase.cs)
+- [ModifierBase](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Beatmap/ModifierBase.cs)
 	- Usage: For triggering specific events in a level.
 - [MetaData](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/MetaData.cs)
 	- Based on: DataManager.MetaData
@@ -45,18 +45,18 @@
 	- Usage: Stores data for BeatmapObjects, PrefabObjects and EventKeyframes.
 - [TimelineMarker](https://github.com/RTMecha/BetterLegacy/blob/master/Editor/Data/TimelineMarker.cs)
 	- Usage: Stores data for Markers.
-- [PrefabType](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/PrefabType.cs)
+- [PrefabType](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Beatmap/PrefabType.cs)
 	- Based on: DataManager.PrefabType
 	- Usage: Organizing Prefabs with names, colors and icons.
-- [ObjectEditorData](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/ObjectEditorData.cs)
+- [ObjectEditorData](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Beatmap/ObjectEditorData.cs)
 	- Based on: DataManager.GameData.BeatmapObject.EditorData
 	- Usage: Data used for an object in the editor.
-- [Marker](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Marker.cs)
+- [Marker](https://github.com/RTMecha/BetterLegacy/blob/master/Core/Data/Beatmap/Marker.cs)
 	- Based on: DataManager.GameData.BeatmapData.Marker
 	- Usage: Organizing sections of a level in the editor.
 - [Document](https://github.com/RTMecha/BetterLegacy/blob/master/Editor/Data/Document.cs)
 	- Usage: Documentation.
-- [EditorWrapper](https://github.com/RTMecha/BetterLegacy/blob/master/Editor/Data/LevelPanel.cs)
+- [LevelPanel](https://github.com/RTMecha/BetterLegacy/blob/master/Editor/Data/LevelPanel.cs)
 	- Usage: Storing editor levels.
 - [PrefabPanel](https://github.com/RTMecha/BetterLegacy/blob/master/Editor/Data/PrefabPanel.cs)
 	- Usage: Storing Prefab panel data.
